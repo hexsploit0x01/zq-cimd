@@ -1,5 +1,5 @@
 {
-  "client_id": "https://cdn.jsdelivr.net/gh/hexsploit0x01/zq-cimd@main/client_metadata.json",
+  "client_id": "https://cdn.jsdelivr.net/gh/hexsploit0x01/zq-cimd@master/client_metadata.json",
   "client_name": "notnikhil security research client",
   "client_uri": "https://hackerone.com/notnikhil",
   "redirect_uris": ["http://127.0.0.1:7777/cb"],
